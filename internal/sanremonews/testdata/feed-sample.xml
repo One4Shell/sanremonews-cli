@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>SanremoNews.it</title>
+		<link>https://www.sanremonews.it/</link>
+		<description>Le ultime notizie da www.sanremonews.it</description>
+		<item>
+			<title>Area Sanremo 2026, l'edizione delle prime volte</title>
+			<link>https://www.sanremonews.it/2026/08/07/leggi-notizia/argomenti/eventi-1/articolo/area-sanremo-2026-ledizione-delle-prime-volte.html</link>
+			<guid>https://www.sanremonews.it/2026/08/07/leggi-notizia/argomenti/eventi-1/articolo/area-sanremo-2026-ledizione-delle-prime-volte.html</guid>
+			<description><![CDATA[Il 17 agosto aprono le iscrizioni. A novembre Sanremo sar&agrave; il cuore delle selezioni]]></description>
+			<pubDate>Sun, 16 Aug 2026 14:49:46 +0200</pubDate>
+			<category>eventi</category>
+			<enclosure url="https://www.sanremonews.it/fileadmin/archivio/sanremonews/2026/08/Area_Sanremo.jpg" length="160373" type="image/jpeg" />
+		</item>
+		<item>
+			<title>Secondo titolo senza image</title>
+			<link>https://www.sanremonews.it/2026/08/01/leggi-notizia/articolo/altro.html</link>
+			<guid>https://www.sanremonews.it/2026/08/01/leggi-notizia/articolo/altro.html</guid>
+			<description>Testo descrizione semplice</description>
+			<pubDate>Sat, 01 Aug 2026 10:00:00 GMT</pubDate>
+		</item>
+	</channel>
+</rss>
